@@ -1,0 +1,19 @@
+{
+  "name": "e-tongue-replit-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/formbody": "^8.0.2",
+    "@fastify/websocket": "^11.2.0",
+    "dotenv": "^17.2.3",
+    "fastify": "^5.6.1",
+    "twilio": "^5.10.3",
+    "ws": "^8.18.3"
+  }
+}
